@@ -8,7 +8,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQu
 import yt_dlp
 
 # ========================== KONFIGURATSIYA ==========================
-BOT_TOKEN = "8425655895:AAGVMLDDr54yfC3LY2iUHHKtJnevQxxk_C8"
+BOT_TOKEN = "8425655895:AAEAALlnHojePElGmgBcXuRUBqkQVcnYlYk"
 ADMIN_USERNAMES = ["hunter0691"]
 DOWNLOADS_FOLDER = "downloads"
 DATA_FILE = "bot_data.json"
@@ -669,4 +669,5 @@ def main():
     application.run_polling(allowed_updates=Update.ALL_TYPES)
 
 if __name__ == '__main__':
+
     main()
